@@ -1,0 +1,6 @@
+RPi.GPIO>=0.7.1
+gpiozero>=1.6.2
+mfrc522>=0.0.7
+rpi-lcd>=0.0.3
+requests>=2.28.0
+

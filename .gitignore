@@ -1,0 +1,105 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual Environment
+project_env/
+venv/
+env/
+ENV/
+.venv/
+virtualenv/
+
+# IDE and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Database Files (uncomment if you don't want to track database)
+# *.db
+# *.sqlite
+# *.sqlite3
+# Trolley.db
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.cache
+*~
+
+# Large media files (uncomment if files are too large for GitHub)
+# GitHub has a 100MB file size limit
+# *.mp4
+# *.mov
+# *.avi
+# Demo-Video.mp4
+
+# Build artifacts
+*.o
+*.a
+*.lib
+*.dll
+*.exe
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Backup files
+*_backup.*
+*.backup
+*.old
+
+# System files
+.DS_Store?
+Icon?

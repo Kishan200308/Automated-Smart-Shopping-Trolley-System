@@ -1,0 +1,9 @@
+Project Abstract: Automated Trolley System Using Raspberry Pi and RFID Reader  
+
+This project introduces an *Automated Trolley System* designed to revolutionize the shopping experience by integrating advanced technologies like Raspberry Pi 4, RC522 RFID Reader, and a 16x2 LCD display. The system simplifies product selection and billing processes in real-time while providing insightful analytics using ThingSpeak.  
+
+The trolley system operates in two modes: *Add Mode* and *Delete Mode, controlled by a single toggle button. In **Add Mode, when a user scans an RFID-tagged product, the system retrieves the product details (name, price) from a preloaded database, displays the product name, its updated quantity, and the corresponding contribution to the total price on the LCD. If the same product is scanned again, its quantity is incremented, and the total is recalculated. In **Delete Mode*, scanning a product decreases its quantity, updating the total price dynamically.  
+
+All transactions and product usage data are uploaded to *ThingSpeak*, enabling real-time visualization of the number of units sold for each product using a bar graph. This feature provides valuable analytics for inventory management and sales monitoring.  
+
+The proposed system offers a seamless, user-friendly shopping experience while automating inventory tracking and data visualization. It is particularly suitable for retail environments, contributing to enhanced efficiency and customer satisfaction.
